@@ -17,7 +17,7 @@ const COLOR = {
   yellow:   { bg: '#FFC107', fg: '#212121' },
   orange:   { bg: '#FF9800', fg: '#ffffff' },
   red:      { bg: '#F44336', fg: '#ffffff' },
-  black:    { bg: '#999999', fg: '#ffffff' },
+  black:    { bg: '#333333', fg: '#ffffff' },
 };
 const TODAY_BORDER = '#1565C0';
 
