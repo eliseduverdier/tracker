@@ -23,8 +23,8 @@ const TODAY_BORDER = '#1565C0';
 function colorFor(units) {
   if (units == null) return COLOR.empty;
   if (units === 0)   return COLOR.green;
-  if (units <= 2)    return COLOR.yellow;
-  if (units <= 6)    return COLOR.orange;
+  if (units <= 4)    return COLOR.yellow;
+  if (units <= 9)    return COLOR.orange;
   return COLOR.red;
 }
 
