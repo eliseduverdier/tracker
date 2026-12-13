@@ -17,6 +17,7 @@ const COLOR = {
   yellow:   { bg: '#FFC107', fg: '#212121' },
   orange:   { bg: '#FF9800', fg: '#ffffff' },
   red:      { bg: '#F44336', fg: '#ffffff' },
+  blanck:   { bg· '#999999', fg: '#ffffff' }
 };
 const TODAY_BORDER = '#1565C0';
 
@@ -24,8 +25,9 @@ function colorFor(units) {
   if (units == null) return COLOR.empty;
   if (units === 0)   return COLOR.green;
   if (units <= 3)    return COLOR.yellow;
-  if (units <= 6)    return COLOR.orange;
-  return COLOR.red;
+  if (units <= 7)    return COLOR.orange;
+  if (units <= 10)    return COLOR.red;
+  return COLOR.black;
 }
 
 // ── Storage ───────────────────────────────────────────────────
